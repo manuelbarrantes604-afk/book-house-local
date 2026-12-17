@@ -361,7 +361,7 @@ function renderHost() {
 function renderFAQ() {
   const Q = LANG === 'es' ? [
     ['¿Por qué reservar directo?', 'Pagas los mismos precios por noche y cargos que en nuestro anuncio, tratas directamente con Manuel y tu pago se procesa de forma segura con Stripe.'],
-    ['¿El precio es el mismo?', 'Sí. Usamos los mismos precios por noche, la misma tarifa de limpieza de $150 y el mismo cargo por huésped extra (a partir del 6.º huésped). Los precios se actualizan automáticamente varias veces al día.'],
+    ['¿El precio es el mismo?', 'Sí. Usamos los mismos precios por noche, la misma tarifa de limpieza de $150 y el mismo cargo por huésped extra (a partir del 6.º huésped). La disponibilidad se actualiza automáticamente desde nuestro calendario de Airbnb cada pocas horas.'],
     ['¿Qué impuestos se cobran?', 'Los impuestos de hospedaje de Arkansas, igual que en cualquier hotel o Airbnb: impuesto estatal (6.5%), impuesto de turismo (2%), impuesto del condado y de la ciudad, y el impuesto local de turismo (A&P, 2%). En total 13.5% en Bentonville y 13.75% en Springdale, sobre las noches y la limpieza. El desglose aparece antes de pagar.'],
     ['¿Cómo se confirma mi reserva?', 'Al pagar, tu tarjeta queda autorizada pero no cobrada. Manuel confirma la disponibilidad (normalmente en menos de una hora) y entonces se hace el cobro, aunque tu llegada sea dentro de meses. Si no puede confirmar, la autorización se libera y no se cobra nada.'],
     ['Llegada y salida', 'Llegada después de las 4:00 PM, salida antes de las 10:00 AM. Entrada autónoma con cerradura inteligente; el código se comparte antes de llegar.'],
@@ -371,7 +371,7 @@ function renderFAQ() {
     ['¿Estadías largas?', `Puedes reservar hasta ${CFG.max_nights} noches en línea. Para más tiempo, escríbenos.`]
   ] : [
     ['Why book direct?', 'You pay the same nightly prices and fees as our listing, deal directly with Manuel, and your payment is processed securely by Stripe.'],
-    ['Is the price really the same?', 'Yes. We use the same nightly prices, the same $150 cleaning fee, and the same extra-guest charge (from the 6th guest). Prices refresh automatically several times a day.'],
+    ['Is the price really the same?', 'Yes. We use the same nightly prices, the same $150 cleaning fee, and the same extra-guest charge (from the 6th guest). Availability updates from our Airbnb calendar automatically every few hours.'],
     ['What taxes are charged?', 'Arkansas lodging taxes, the same ones any hotel or Airbnb collects: state sales tax (6.5%), state tourism tax (2%), county and city sales tax, and the local A&P tourism tax (2%). That is 13.5% in Bentonville and 13.75% in Springdale, on the nights and the cleaning fee. You see the breakdown before you pay.'],
     ['How is my booking confirmed?', 'When you pay, your card is authorized but not charged. Manuel confirms the dates (usually within the hour) and the charge goes through then, even if your stay is months away. If he can’t confirm, the hold is released and you are not charged.'],
     ['Check-in and checkout', 'Check-in after 4:00 PM, checkout before 10:00 AM. Self check-in with a smart lock — the code is shared before you arrive.'],
