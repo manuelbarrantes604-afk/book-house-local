@@ -143,7 +143,8 @@ function applyLang() {
 function renderAll() { renderNav(); renderTitle(); if (S.view === 'index') { renderHeroSearch(); renderFilter(); renderListings(); }
   else { renderCrumbs(); renderDetail(); renderBook(); renderMapSide(); renderReviews(); renderHost(); } renderFAQ(); renderFresh(); }
 function renderTitle() { const tag = LANG === 'es' ? CFG.tagline_es : CFG.tagline_en;
-  document.title = S.view === 'listing' ? `${H().name} · ${H().city}, AR Vacation Rental · ${CFG.brand}` : `${CFG.brand} · ${S.loc === 'all' ? (LANG === 'es' ? 'Casas vacacionales en el Noroeste de Arkansas' : 'Vacation Rentals in Northwest Arkansas') : locName(S.loc) + ', AR'}`;
+  const SEO_T = { bentonville: 'Close to It All · Bentonville, AR Vacation Rental · 3BR Home Near Crystal Bridges | Book House Local', springdale: 'Villa Nica · Springdale, AR Vacation Rental · Sleeps 10, Near Downtown | Book House Local' };
+  document.title = S.view === 'listing' && SEO_T[S.home] ? SEO_T[S.home] : (LANG === 'es' && S.view !== 'listing' ? `${CFG.brand} · ${S.loc === 'all' ? 'Casas vacacionales en el Noroeste de Arkansas' : locName(S.loc) + ', AR'}` : `${CFG.brand} · Vacation Rentals in Bentonville & Springdale, Northwest Arkansas`);
   const c = $('link[rel=canonical]'); if (c) c.href = location.origin + (S.view === 'listing' ? homePath(S.home) : ROOT_PATH);
   $$('[data-area]').forEach(e => e.hidden = !(S.view === 'listing' && e.dataset.area === S.home)); }
 function renderNav() {
